@@ -1,0 +1,14 @@
+{
+	"MIST_LUCK": {
+		"Name": "Luck",
+		"Hint": "A fate roll: the Hope die + Luck against the Fear die, no difficulty. The result is Hope or Fear.",
+		"Hope": "Hope",
+		"Fear": "Fear",
+		"Outcome": {
+			"Hope": "Hope",
+			"Fear": "Fear",
+			"Critical": "Critical Success"
+		},
+		"NoActor": "Select a character token or assign yourself a character."
+	}
+}
